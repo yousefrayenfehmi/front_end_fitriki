@@ -80,14 +80,14 @@ export const AddressInput: React.FC<AddressInputProps> = ({
       
       if (details) {
         setQuery(prediction.mainText);
-        setShowSuggestions(false);
-        setIsFocused(false);
-        onAddressSelect({
+    setShowSuggestions(false);
+    setIsFocused(false);
+    onAddressSelect({
           fullAddress: details.formattedAddress,
           city: details.city,
           latitude: details.latitude,
           longitude: details.longitude,
-        });
+    });
       }
     } catch (error) {
       console.error('Erreur récupération détails:', error);
